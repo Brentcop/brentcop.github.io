@@ -1,0 +1,28 @@
+/* autoClipp pages: one readable column on the VOD After Dark night palette. */
+:root {
+  --bg: #0e1024; --surface: #171a35; --line: #2a2e55; --fg: #ecebf7; --muted: #a3a5c8; --accent: #f0ce6a;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg: #f4f3fa; --surface: #ffffff; --line: #dcdbea; --fg: #1a1c35; --muted: #5b5e82; --accent: #7a5c00;
+          color-scheme: light; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+       font: 17px/1.65 "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif; }
+.wrap { max-width: 680px; margin: 0 auto; padding: 40px max(18px, env(safe-area-inset-left)) 64px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+header img { width: 56px; height: 56px; border-radius: 14px; }
+header .name { font-weight: 700; font-size: 20px; line-height: 1.2; }
+header .by { color: var(--muted); font-size: 14px; }
+h1 { font-size: clamp(28px, 6vw, 38px); line-height: 1.15; margin: 0 0 10px; text-wrap: balance; }
+h2 { font-size: 21px; margin: 34px 0 8px; }
+p, li { max-width: 65ch; }
+ul { padding-left: 22px; }
+li + li { margin-top: 6px; }
+a { color: var(--accent); }
+.muted { color: var(--muted); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 6px 20px; margin: 22px 0; }
+nav { display: flex; flex-wrap: wrap; gap: 10px 22px; border-top: 1px solid var(--line); margin-top: 44px; padding-top: 18px;
+      font-size: 15px; }
+code { font-family: Consolas, "Cascadia Mono", monospace; font-size: 15px; }
